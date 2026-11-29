@@ -1,0 +1,445 @@
+
+:root {
+    --brand: #165C3B;
+    --brand-hover: #10482E;
+    --accent: #168653;
+    --accent-soft: #E6F4ED;
+
+    --background: #FFFFFF;
+    --surface: #F6F8F6;
+    --surface-hover: #EDF3EE;
+
+    --text-primary: #17251E;
+    --text-secondary: #65736B;
+    --border: #E0E7E2;
+
+    --success: #168653;
+    --warning: #B7791F;
+    --danger: #B94A48;
+
+    --radius: 10px;
+}
+
+.stApp {
+    background: var(--background);
+    color: var(--text-primary);
+    font-family: Inter, "Segoe UI", sans-serif;
+}
+
+.block-container {
+    max-width: 1440px;
+    padding: 2.5rem 3rem 4rem;
+}
+
+h1, h2, h3 {
+    color: var(--text-primary);
+    letter-spacing: -0.035em;
+    font-weight: 650;
+}
+
+[data-testid="stSidebar"] {
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] .block-container {
+    padding: 1.5rem;
+}
+
+[data-testid="stHeader"] {
+    background: rgba(255, 255, 255, 0.96);
+}
+
+[data-testid="stFileUploaderDropzone"] {
+    background: #F7FAF8;
+    border: 1.5px dashed #A9C4B3;
+    border-radius: 12px;
+    padding: 2rem;
+    transition: background 150ms ease;
+}
+
+[data-testid="stFileUploaderDropzone"]:hover {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+}
+
+[data-testid="stFileUploader"] button {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.stButton > button,
+.stDownloadButton > button {
+    min-height: 44px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 150ms ease;
+}
+
+.stButton > button[kind="primary"] {
+    background: var(--brand);
+    border-color: var(--brand);
+    color: white;
+}
+
+.stButton > button[kind="primary"]:hover {
+    background: var(--brand-hover);
+    border-color: var(--brand-hover);
+}
+
+[data-testid="stMetric"] {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+}
+
+[data-testid="stMetricValue"] {
+    font-weight: 650;
+    letter-spacing: -0.04em;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--text-secondary);
+}
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-color: var(--border);
+    border-radius: 12px;
+}
+
+[data-testid="stTabs"] button {
+    font-weight: 550;
+}
+
+[data-testid="stProgress"] {
+    padding: 8px 0;
+}
+
+[data-testid="stVideo"] video {
+    border-radius: 12px;
+    background: #111815;
+}
+
+.cc-brand {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--brand);
+    letter-spacing: -2px;
+    line-height: 1.2;
+}
+
+.cc-tagline {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin: 5px 0 24px;
+}
+
+.cc-eyebrow {
+    color: var(--brand);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.cc-heading {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -1.8px;
+    color: var(--text-primary);
+    margin-bottom: 12px;
+}
+
+.cc-subtitle {
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 680px;
+    margin-bottom: 26px;
+}
+
+.cc-steps {
+    display: flex;
+    gap: 12px;
+    margin: 18px 0 28px;
+}
+
+.cc-step {
+    flex: 1;
+    padding-top: 12px;
+    border-top: 3px solid var(--border);
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.cc-step.active {
+    border-color: var(--accent);
+    color: var(--brand);
+    font-weight: 650;
+}
+
+.cc-step.done {
+    border-color: var(--brand);
+    color: var(--brand);
+}
+
+.cc-section-title {
+    font-size: 19px;
+    font-weight: 650;
+    letter-spacing: -0.5px;
+    margin-bottom: 5px;
+}
+
+.cc-section-description {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+}
+
+.cc-privacy {
+    padding: 16px;
+    border: 1px solid var(--border);
+    background: var(--accent-soft);
+    border-radius: var(--radius);
+    font-size: 12px;
+    line-height: 1.7;
+    color: var(--brand);
+}
+
+.cc-footer {
+    margin-top: 36px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+    .block-container {
+        padding: 1.5rem 1rem;
+    }
+
+    .cc-heading {
+        font-size: 30px;
+    }
+
+    .cc-steps {
+        gap: 6px;
+    }
+}
+
+/* ClassCue workspace refinement */
+
+[data-testid="stSidebar"] {
+    background: #F5F8F6;
+}
+
+[data-testid="stSidebar"] button {
+    text-align: left;
+    justify-content: flex-start;
+    padding-left: 16px;
+}
+
+.block-container {
+    max-width: 1600px;
+    padding-top: 2rem;
+}
+
+[data-testid="stMetric"] {
+    background: #FFFFFF;
+    border: 1px solid var(--border);
+    padding: 20px;
+    min-height: 110px;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: clamp(20px, 2vw, 30px);
+}
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: #FFFFFF;
+    border-radius: 12px;
+}
+
+.stButton > button,
+.stDownloadButton > button {
+    cursor: pointer;
+    transition:
+        background 150ms ease,
+        border-color 150ms ease,
+        color 150ms ease;
+}
+
+.stButton > button:hover {
+    border-color: var(--accent);
+    color: var(--brand);
+    background: var(--accent-soft);
+}
+
+.stButton > button[kind="primary"]:hover {
+    color: #FFFFFF;
+    background: var(--brand-hover);
+}
+
+.stButton > button:focus-visible,
+.stDownloadButton > button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+[data-testid="stTabs"] [role="tablist"] {
+    gap: 8px;
+    border-bottom: 1px solid var(--border);
+}
+
+[data-testid="stTabs"] button {
+    padding: 12px 14px;
+    font-size: 13px;
+}
+
+[data-testid="stTabs"] button[aria-selected="true"] {
+    color: var(--brand);
+    font-weight: 700;
+}
+
+[data-testid="stVideo"] {
+    background: #111815;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+[data-testid="stTextInput"] input {
+    min-height: 44px;
+}
+
+.cc-panel-label {
+    color: var(--text-secondary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.cc-instruction {
+    background: var(--accent-soft);
+    border-left: 3px solid var(--accent);
+    color: var(--brand);
+    border-radius: 5px;
+    padding: 12px 15px;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+.cc-quality-card {
+    background: #FFFFFF;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 14px;
+}
+
+.cc-quality-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.cc-quality-value {
+    font-size: 30px;
+    font-weight: 750;
+    letter-spacing: -1px;
+    margin-top: 6px;
+}
+
+.cc-quality-excellent {
+    color: #165C3B;
+}
+
+.cc-quality-good {
+    color: #168653;
+}
+
+.cc-quality-average {
+    color: #B7791F;
+}
+
+.cc-quality-poor {
+    color: #B94A48;
+}
+
+.cc-quality-unknown {
+    color: #65736B;
+}
+
+.cc-stage {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid var(--border);
+    padding: 14px 0;
+}
+
+.cc-stage-name {
+    flex: 1;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.cc-stage-status {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.cc-stage-completed {
+    color: var(--success);
+}
+
+.cc-stage-active {
+    color: var(--brand);
+    font-weight: 700;
+}
+
+.cc-stage-pending {
+    color: var(--text-secondary);
+}
+
+.cc-stage-failed {
+    color: var(--danger);
+}
+
+.cc-report-description {
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin-bottom: 14px;
+}
+
+@media (max-width: 768px) {
+    .block-container {
+        padding: 1.5rem 1rem;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 14px;
+        min-height: 85px;
+    }
+
+    [data-testid="stTabs"] button {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .cc-quality-value {
+        font-size: 24px;
+    }
+}
+
+.cc-eyebrow:empty {
+    display: none;
+}
