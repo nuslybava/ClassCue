@@ -291,9 +291,9 @@ class WhisperTranscriber:
 
             generated, info = model.transcribe(
                 audio,
-                beam_size=3,
+                beam_size=5,
                 vad_filter=True,
-                condition_on_previous_text=False,
+                condition_on_previous_text=True,
             )
 
             transcript: list[TranscriptSegment] = []
