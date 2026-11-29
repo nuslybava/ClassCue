@@ -1,0 +1,83 @@
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+credentials/
+secrets/
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Confidential recordings and transcripts
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.aac
+*.vtt
+*.srt
+
+# Archives and backups
+*.zip
+*.rar
+*.7z
+*.bak
+*.backup
+*_backup.*
+*_before_*
+backup/
+backups/
+archive/
+
+# Generated and confidential data
+data/
+datasets/
+uploads/
+recordings/
+transcripts/
+outputs/
+reports/
+captures/
+temp/
+tmp/
+logs/
+private/
+*.log
+*.part
+
+# Local AI models
+models/
+*.gguf
+*.safetensors
+*.onnx
+
+# Development tools and operating system
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+desktop.ini

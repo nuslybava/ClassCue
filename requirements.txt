@@ -1,0 +1,36 @@
+
+# ClassCue - Application dependencies
+# Development environment: Python 3.12.10
+
+# Application interface
+streamlit==1.67.0
+plotly==7.2.0
+pandas==3.1.1
+
+# AI inference and structured responses
+ollama==0.6.3
+pydantic==2.14.4
+
+# Speech transcription
+faster-whisper==1.2.1
+ctranslate2==4.9.1
+
+# Audio and visual processing
+opencv-python-headless==5.1.0.95
+numpy==2.5.5
+pillow==13.0.0
+
+# Subtitle processing
+webvtt-py==0.8.0
+srt==3.5.3
+
+# Networking and recording downloads
+httpx==0.29.0
+yt-dlp==2026.11.23
+gdown==6.5.2
+
+# Configuration
+python-dotenv==1.2.4
+
+# PDF report generation
+reportlab==5.1.2
